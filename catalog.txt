@@ -1,6 +1,6 @@
-JYjhINtm0wt9nmuRYqzFVo7J/tRUWjRSPp7vZDNdVZbWXinFlBZNCULOgbDVduuAvx8BL1k+dLVhIZY8KCsxb9lzgxfF5opiAhcKi7b8qQ8GC4QppeICFf0kBukA+kgd0/kGtZazlNJ7Q9oaXTGPWvQO1f3iQLmQwyqjUqtoJz0LOfMWkHecF+66cCD/zLc1YT4HFK9jJQott7emPdX4rt1Jl3xgMH/QKLatUxwdC+xbhxj8+QJ8W5TI/oP/18ziSWz04icgC1OioSIAIh1c+QyqDkYxtYhjZkYVe94ghR0mYS2uk2Mw6Qss7OZp3vHsVaTlrLD7kiGtYAN0VMlBNmQ73wu1y9irC+YqQQ7RqTop7TBXvVJtjS1dofbOsaj0l89RwO+Ly2d8H6unkWjJ7b62EYQSEnTIz97Ft7p2G5FNCh21QwqUUkX8kyfumhVTHn2vABHgKXcOzZ4tC+7g6XYX7ZnXCnMEMn8CfQ8Ie7vAZpLzTaAdVsRjObMIDKFY
+QF+yj5qbdfUSNfylmSWRC76u/nnaeM4BiD8/Kq3LAUOvv6jJSmV5CE+oxHl8JG4Mu+qVo6SxN+CFS2h/008iYDfWq7wMpMuKBphspudZyKQxHK700YoX9E0QImrZYe2PLE+AkHYagGfN0YMcx7bGiSpNR7StHHo4rcLqmEEMxfoVJtiVURMZngypusmnswoeykTMiez9SY7SDJLbwpbT3BU4Cflci0ICscPA9Vby6883E+lnks5bnUAZh1NVGHlHg4V8jdsAbULhLgibwlsjpyOuLeWQotJNdUtpJWUdim80JCJ/HNcjRSt9/3+Sq4zTk0vA+3455Kwgh39CXvXvMZlYlvHtbotBz11JPmtczayXfB9BxgxrCpmeZbwCgEkZK2Z9tHMldj7VGWmy9GleuaGMWlfkwdElk2i7CrXVGrARpPjO0YOQuZg3qsYGMMzvEYaQvszhQ7csF6CXX32LgXyPpRia+Ym1fd3xgoHxHUiX7qT3jLE37qeJf04g55dJ
 {
-    "sequence":  5,
+    "sequence":  6,
     "games":  [
                   {
                       "name":  "DinoVolcano",
@@ -19,6 +19,16 @@ JYjhINtm0wt9nmuRYqzFVo7J/tRUWjRSPp7vZDNdVZbWXinFlBZNCULOgbDVduuAvx8BL1k+dLVhIZY8
                       "size":  226681264,
                       "sha256":  "43736333eee9f2ccbd76595929a19f54c3d6970727d5c42399c419ae5acf313b",
                       "cover":  "https://raw.githubusercontent.com/frankydess/games/main/covers/Dreamscape.png"
+                  },
+                  {
+                      "name":  "Invasion - School Escape",
+                      "type":  "native",
+                      "version":  "1.0.0",
+                      "url":  "https://github.com/frankydess/games/releases/download/Invasion---School-Escape-v1.0.0/Invasion---School-Escape-1.0.0.zip",
+                      "size":  85919310,
+                      "sha256":  "012c670369eee5d24afe1c445b96844b374642dffde055be70f0c73b1f1fb39e",
+                      "cover":  "https://raw.githubusercontent.com/frankydess/games/main/covers/Invasion---School-Escape.png",
+                      "title":  "Invasion: School Escape"
                   },
                   {
                       "name":  "Khelone",
