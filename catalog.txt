@@ -1,7 +1,16 @@
-uWw8RY4ByZjN7KabYL7TjZ1PcdOQse+3oWWMONLu0tWaDqxYP6Fub/gqUU0vUl2QdVNj6VHudvPLl+6SR1C2oAiiWDJWU9l1hrY16Po4ougaciDWaLFnoOnJoOsnHQckvQZ6N+Uaura/8hc0uLNntFF1Y8hc+j5JabSg5tgtsjxDFucBlK6CayywnGV8hNZhoveIcXeBxYC322ph4tRttYKMH9s3ekD1X843atTJSLXeVq7F1lXmFmqkIfeHRGfLOPqc/+oZpPEDWG7knA8yd+tT7KfSiLmHkLlEzT54ESvbx9wjhJXj3Ub9iz/hlgYB7uS9cMR8yOrYQPDDtqXU5pefPx4W0iBM1OkiKdQDrhmCp/DY8h+eyRG3T8SZcHk7gHQd6ty443L6xFwCZx6y2MW6wzTMgNFWWYcLUt/ELrQABO5gIMTmFdg7byM/ZkYCZTaP5pFgzpk9okuzEw8Vd9f579p/zP4KLGSnuU0+qf0X+VHY2H3EKWYMuOup5sJZ
+YHgwtDq9euK8VfZillmRHF/GJISM84IDn6FS4w1w9k2nFa4+Zua7wRGiSa0ZpXyatJCYK24GjLq4PV+CH68XTlVMgZfQdHE2DO+hqSFBEXoaIIALWPAyRPiVhopZypO77Lf/eGkYpgJu36/hzGWuFfVOm5wBZp8VDafpogn16n+C6ujCeTDuqwwswDEK/aVyW8EpP/lLgJApMA8asIxC/HJONpMcac1tQeRb3k6/kEXIPYhv3bOBavDFwuWZBn/JTqaLW/I959ap/CxfdYa7P6tFm6uhL2a75jmhfU+fbRBVu2eSQZ4NyfMicucRxKbeyE2U5YPpvWRYfeDdE/1wArwKEyhV5CPC0uCRgHKCdHrib7qEmJQiVwBmqoQHQutSSckH9KaH2bVldEAggHQbw+7oPYGpyGS2FBqVcfLeA0LOC2O0t07PL/0t5RJhS4dgaTgarwtvdQiatwHaLPV8U/+6fa9dB7sFHPjbkg0Ly9ctr4ffdBVQKAxcvlPNakDr
 {
-    "sequence":  1,
+    "sequence":  2,
     "games":  [
+                  {
+                      "name":  "DinoVolcano",
+                      "type":  "native",
+                      "version":  "1.0.3",
+                      "url":  "https://github.com/frankydess/games/releases/download/DinoVolcano-v1.0.3/DinoVolcano-1.0.3.zip",
+                      "size":  40217596,
+                      "sha256":  "55f4dd71fc5e786fd66a6e35b2a89b0ee3e5d37a7c4f454120e4252311615751",
+                      "cover":  "https://raw.githubusercontent.com/frankydess/games/main/covers/DinoVolcano.png"
+                  },
                   {
                       "name":  "Khelone",
                       "type":  "native",
