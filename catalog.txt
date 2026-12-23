@@ -1,6 +1,6 @@
-YHgwtDq9euK8VfZillmRHF/GJISM84IDn6FS4w1w9k2nFa4+Zua7wRGiSa0ZpXyatJCYK24GjLq4PV+CH68XTlVMgZfQdHE2DO+hqSFBEXoaIIALWPAyRPiVhopZypO77Lf/eGkYpgJu36/hzGWuFfVOm5wBZp8VDafpogn16n+C6ujCeTDuqwwswDEK/aVyW8EpP/lLgJApMA8asIxC/HJONpMcac1tQeRb3k6/kEXIPYhv3bOBavDFwuWZBn/JTqaLW/I959ap/CxfdYa7P6tFm6uhL2a75jmhfU+fbRBVu2eSQZ4NyfMicucRxKbeyE2U5YPpvWRYfeDdE/1wArwKEyhV5CPC0uCRgHKCdHrib7qEmJQiVwBmqoQHQutSSckH9KaH2bVldEAggHQbw+7oPYGpyGS2FBqVcfLeA0LOC2O0t07PL/0t5RJhS4dgaTgarwtvdQiatwHaLPV8U/+6fa9dB7sFHPjbkg0Ly9ctr4ffdBVQKAxcvlPNakDr
+AVc/t9MvG7zlnQo7BWjUWG5MEuQk0uQNwH4ZXmkMJpMWo9MK9GPyddyN9z7SnwB4yWLtXLwCvfXpVBOwdXham4Ru01fAHX4b2chW/ZWEcjetjB4Svi1s3OyXOTQtSMB7W4PcTv+JMtQ0oC8LWHJwv+wSFE9WqRWdG0+JVpjjZrp8oqB8fIa3FEkzzvf7wcEK5sWhCqMS6F9MtDFOckopTZ8Mf8hc23cCP0PrXQp2/HIbAhYIrCH/GjDgtXyLsNcJiOAyIwyWcIafP1NZzA36kbcF63bG//dblmV8tvkXIIzdKN5GKFNKRyUdSBjMsV474A6RzWr2nbBOCi2BvoaGDkeh7uqhCwyWUXgfpIOd2t+C0UxCiph5el8Ste0YAaJqHef4vKahByxXoUjKJThPrXimoJdifA22l30OJ4B0tJsM0Mm2uM+7V/rz7Ty4L6OuWz4gUEYp0KrrZ6NDjKaSAFrIcCuMKgnnZ5e/LtwmrqA8FHLqE5LGPqLf40z5wvbl
 {
-    "sequence":  2,
+    "sequence":  3,
     "games":  [
                   {
                       "name":  "DinoVolcano",
@@ -10,6 +10,15 @@ YHgwtDq9euK8VfZillmRHF/GJISM84IDn6FS4w1w9k2nFa4+Zua7wRGiSa0ZpXyatJCYK24GjLq4PV+C
                       "size":  40217596,
                       "sha256":  "55f4dd71fc5e786fd66a6e35b2a89b0ee3e5d37a7c4f454120e4252311615751",
                       "cover":  "https://raw.githubusercontent.com/frankydess/games/main/covers/DinoVolcano.png"
+                  },
+                  {
+                      "name":  "Dreamscape",
+                      "type":  "native",
+                      "version":  "1.0.3",
+                      "url":  "https://github.com/frankydess/games/releases/download/Dreamscape-v1.0.3/Dreamscape-1.0.3.zip",
+                      "size":  226681264,
+                      "sha256":  "43736333eee9f2ccbd76595929a19f54c3d6970727d5c42399c419ae5acf313b",
+                      "cover":  "https://raw.githubusercontent.com/frankydess/games/main/covers/Dreamscape.png"
                   },
                   {
                       "name":  "Khelone",
