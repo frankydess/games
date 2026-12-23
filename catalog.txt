@@ -1,6 +1,6 @@
-gjorZOLmoCgiJpYVbPsxZepu7Y+VpQii4PKQM/L1Av6LMYR9B+vU4rpn6kgr9i5oLzLl/L//6X7BbH93Lc8Z+fxy6iHhNljpkfJeMFZgMcKLk3azuux5ZgevmBTSI+gappch4+XdnYcA3JkWlWiNE2Dd3sBK7FBIwbAvZspq0N47txJ+0/gJZAiWL/2kMHLm+ZNuoIUTL4Sr9LhkQNw8uR/SxgovTEbOrvUiScD37Kl2kfsjea8PxBmk4iwdMwMgJrXNk1rRqiTHdfqLth02otMsrN0ueS0gRbkAU18mx+4rY0/7xJNWCr1uo4Jqabug9XjRU8bLJIX1HlX2QWg6Cs5ab/VIfEK8F7z8jweA2aEKWYwR/Zzn212zK21GkTipgYgXB6HAzG4roJsGnDy414TKdlafLJYP81Lxft9kq7bTlxinLGi05A71gHqSMdcv1PBAXvK+UiBbwDsy8FGftYtOiz6G+xbZd50bHlJwkva7k0/xXT2BkwHru6TbZJxT
+JYjhINtm0wt9nmuRYqzFVo7J/tRUWjRSPp7vZDNdVZbWXinFlBZNCULOgbDVduuAvx8BL1k+dLVhIZY8KCsxb9lzgxfF5opiAhcKi7b8qQ8GC4QppeICFf0kBukA+kgd0/kGtZazlNJ7Q9oaXTGPWvQO1f3iQLmQwyqjUqtoJz0LOfMWkHecF+66cCD/zLc1YT4HFK9jJQott7emPdX4rt1Jl3xgMH/QKLatUxwdC+xbhxj8+QJ8W5TI/oP/18ziSWz04icgC1OioSIAIh1c+QyqDkYxtYhjZkYVe94ghR0mYS2uk2Mw6Qss7OZp3vHsVaTlrLD7kiGtYAN0VMlBNmQ73wu1y9irC+YqQQ7RqTop7TBXvVJtjS1dofbOsaj0l89RwO+Ly2d8H6unkWjJ7b62EYQSEnTIz97Ft7p2G5FNCh21QwqUUkX8kyfumhVTHn2vABHgKXcOzZ4tC+7g6XYX7ZnXCnMEMn8CfQ8Ie7vAZpLzTaAdVsRjObMIDKFY
 {
-    "sequence":  4,
+    "sequence":  5,
     "games":  [
                   {
                       "name":  "DinoVolcano",
@@ -37,6 +37,15 @@ gjorZOLmoCgiJpYVbPsxZepu7Y+VpQii4PKQM/L1Av6LMYR9B+vU4rpn6kgr9i5oLzLl/L//6X7BbH93
                       "size":  43168212,
                       "sha256":  "77645e03d278467a40343f73375b6795ea88e515eaf7f3e7a2dec212a78ab337",
                       "cover":  "https://raw.githubusercontent.com/frankydess/games/main/covers/MonPetitTerrarium.png"
+                  },
+                  {
+                      "name":  "SchoolEscape",
+                      "type":  "native",
+                      "version":  "1.0.3",
+                      "url":  "https://github.com/frankydess/games/releases/download/SchoolEscape-v1.0.3/SchoolEscape-1.0.3.zip",
+                      "size":  35299797,
+                      "sha256":  "5dc7bbf01b98d72063286f8c651458ba53144d6a3b4f5935b34733c532aad6c4",
+                      "cover":  "https://raw.githubusercontent.com/frankydess/games/main/covers/SchoolEscape.png"
                   }
               ]
 }
